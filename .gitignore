@@ -1,0 +1,7 @@
+# Competition data is not redistributed
+data/
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
